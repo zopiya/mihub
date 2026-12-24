@@ -8,32 +8,32 @@
 ## 📡 最新同步状态
 
 <!-- SYNC_STATUS:START -->
-> 最后一次运行：**2026-12-23T00:19:28Z**（UTC）
+> 最后一次运行：**2026-12-24T00:08:51Z**（UTC）
 >
 > ⚠️ 上次运行里这些资源拉取/校验失败了，下面表格显示的还是更早的旧版本：flclash
 
 | 资源 | 当前版本 | 更新时间 (UTC) |
 | --- | --- | --- |
 | asn | `latest` | 2026-08-07T04:10:43Z |
-| clash-rules | `59089fcd03b9` | 2026-12-23T00:19:20Z |
-| cvr-linux-amd64-deb | `v2.6.0` | 2026-12-23T00:19:24Z |
-| cvr-linux-amd64-rpm | `v2.6.0` | 2026-12-23T00:19:22Z |
-| cvr-macos-aarch64 | `v2.6.0` | 2026-12-23T00:19:25Z |
-| cvr-windows-x64 | `v2.6.0` | 2026-12-23T00:19:23Z |
+| clash-rules | `30fbf8585645` | 2026-12-24T00:08:41Z |
+| cvr-linux-amd64-deb | `v2.6.0` | 2026-12-24T00:08:46Z |
+| cvr-linux-amd64-rpm | `v2.6.0` | 2026-12-24T00:08:44Z |
+| cvr-macos-aarch64 | `v2.6.0` | 2026-12-24T00:08:47Z |
+| cvr-windows-x64 | `v2.6.0` | 2026-12-24T00:08:45Z |
 | flc-android-arm64-v8a | `v0.9.4` | 2026-11-20T01:44:54Z |
-| flc-linux-amd64-deb | `v0.9.7` | 2026-12-23T00:19:28Z |
-| flc-linux-amd64-rpm | `v0.9.7` | 2026-12-23T00:19:27Z |
-| flc-macos-arm64 | `v0.9.7` | 2026-12-23T00:19:27Z |
-| flc-windows-x64 | `v0.9.7` | 2026-12-23T00:19:28Z |
-| geo-country.mmdb | `2026-12-22T0` | 2026-12-23T00:19:17Z |
-| geo-geoip.dat | `2026-12-22T0` | 2026-12-23T00:19:16Z |
-| geo-geosite.dat | `2026-12-22T0` | 2026-12-23T00:19:17Z |
-| metacubexd | `v1.281.1` | 2026-12-23T00:19:14Z |
+| flc-linux-amd64-deb | `v0.9.7` | 2026-12-24T00:08:51Z |
+| flc-linux-amd64-rpm | `v0.9.7` | 2026-12-24T00:08:49Z |
+| flc-macos-arm64 | `v0.9.7` | 2026-12-24T00:08:49Z |
+| flc-windows-x64 | `v0.9.7` | 2026-12-24T00:08:50Z |
+| geo-country.mmdb | `2026-12-23T0` | 2026-12-24T00:08:38Z |
+| geo-geoip.dat | `2026-12-23T0` | 2026-12-24T00:08:38Z |
+| geo-geosite.dat | `2026-12-23T0` | 2026-12-24T00:08:38Z |
+| metacubexd | `v1.281.1` | 2026-12-24T00:08:36Z |
 | mihomo-darwin-arm64 | `v1.19.35` | 2026-12-12T10:29:29Z |
 | mihomo-linux-amd64 | `v1.19.35` | 2026-12-12T10:29:31Z |
 | mihomo-windows-amd64 | `v1.19.35` | 2026-12-12T10:29:30Z |
-| qure | `4ec0bc969be9` | 2026-12-23T00:19:19Z |
-| yacd-meta | `4ca0ede71dec` | 2026-12-23T00:19:15Z |
+| qure | `4ec0bc969be9` | 2026-12-24T00:08:40Z |
+| yacd-meta | `4ca0ede71dec` | 2026-12-24T00:08:36Z |
 | zashboard | `v3.30.0` | 2026-10-29T23:53:46Z |
 <!-- SYNC_STATUS:END -->
 
