@@ -8,32 +8,32 @@
 ## 📡 最新同步状态
 
 <!-- SYNC_STATUS:START -->
-> 最后一次运行：**2026-12-26T23:31:14Z**（UTC）
+> 最后一次运行：**2026-12-27T23:40:20Z**（UTC）
 >
 > ⚠️ 上次运行里这些资源拉取/校验失败了，下面表格显示的还是更早的旧版本：flclash
 
 | 资源 | 当前版本 | 更新时间 (UTC) |
 | --- | --- | --- |
 | asn | `latest` | 2026-08-07T04:10:43Z |
-| clash-rules | `7d92f12b0380` | 2026-12-26T23:31:02Z |
-| cvr-linux-amd64-deb | `v2.6.0` | 2026-12-26T23:31:09Z |
-| cvr-linux-amd64-rpm | `v2.6.0` | 2026-12-26T23:31:07Z |
-| cvr-macos-aarch64 | `v2.6.0` | 2026-12-26T23:31:10Z |
-| cvr-windows-x64 | `v2.6.0` | 2026-12-26T23:31:08Z |
+| clash-rules | `903ae8cf14b2` | 2026-12-27T23:40:06Z |
+| cvr-linux-amd64-deb | `v2.6.0` | 2026-12-27T23:40:13Z |
+| cvr-linux-amd64-rpm | `v2.6.0` | 2026-12-27T23:40:11Z |
+| cvr-macos-aarch64 | `v2.6.0` | 2026-12-27T23:40:15Z |
+| cvr-windows-x64 | `v2.6.0` | 2026-12-27T23:40:12Z |
 | flc-android-arm64-v8a | `v0.9.4` | 2026-11-20T01:44:54Z |
-| flc-linux-amd64-deb | `v0.9.7` | 2026-12-26T23:31:14Z |
-| flc-linux-amd64-rpm | `v0.9.7` | 2026-12-26T23:31:13Z |
-| flc-macos-arm64 | `v0.9.7` | 2026-12-26T23:31:12Z |
-| flc-windows-x64 | `v0.9.7` | 2026-12-26T23:31:14Z |
-| geo-country.mmdb | `2026-12-26T0` | 2026-12-26T23:30:59Z |
-| geo-geoip.dat | `2026-12-26T0` | 2026-12-26T23:30:57Z |
-| geo-geosite.dat | `2026-12-26T0` | 2026-12-26T23:30:58Z |
-| metacubexd | `v1.281.1` | 2026-12-26T23:30:55Z |
-| mihomo-darwin-arm64 | `v1.19.36` | 2026-12-26T23:31:04Z |
-| mihomo-linux-amd64 | `v1.19.36` | 2026-12-26T23:31:06Z |
-| mihomo-windows-amd64 | `v1.19.36` | 2026-12-26T23:31:05Z |
-| qure | `4ec0bc969be9` | 2026-12-26T23:31:01Z |
-| yacd-meta | `19ca4bbc3542` | 2026-12-26T23:30:56Z |
+| flc-linux-amd64-deb | `v0.9.7` | 2026-12-27T23:40:20Z |
+| flc-linux-amd64-rpm | `v0.9.7` | 2026-12-27T23:40:19Z |
+| flc-macos-arm64 | `v0.9.7` | 2026-12-27T23:40:17Z |
+| flc-windows-x64 | `v0.9.7` | 2026-12-27T23:40:19Z |
+| geo-country.mmdb | `2026-12-27T0` | 2026-12-27T23:40:02Z |
+| geo-geoip.dat | `2026-12-27T0` | 2026-12-27T23:40:01Z |
+| geo-geosite.dat | `2026-12-27T0` | 2026-12-27T23:40:02Z |
+| metacubexd | `v1.281.1` | 2026-12-27T23:40:00Z |
+| mihomo-darwin-arm64 | `v1.19.36` | 2026-12-27T23:40:07Z |
+| mihomo-linux-amd64 | `v1.19.36` | 2026-12-27T23:40:09Z |
+| mihomo-windows-amd64 | `v1.19.36` | 2026-12-27T23:40:08Z |
+| qure | `4ec0bc969be9` | 2026-12-27T23:40:05Z |
+| yacd-meta | `19ca4bbc3542` | 2026-12-27T23:40:00Z |
 | zashboard | `v3.30.0` | 2026-10-29T23:53:46Z |
 <!-- SYNC_STATUS:END -->
 
